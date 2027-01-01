@@ -26,6 +26,11 @@ const readMessage=document.getElementById("readMessage");
 const readName=document.getElementById("readName");
 const closeButton=document.getElementById("closeButton");
 
+let giftCount = 0;
+let placing = false;
+let tapX = 50;
+let tapY = 50;
+
 function showGift(gift) {
     const image=document.createElement("img");
     image.src=gift.picture;

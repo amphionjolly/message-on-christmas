@@ -14,6 +14,7 @@ body {
     position: relative;
     width: fit-content;
     margin: 16px auto;
+    z-index: 1; position: relative;
 }
  
 #treeImage {
@@ -35,12 +36,14 @@ body {
 .gift {
     position: absolute;
     width: 10%;
-    transform: translate(-50%, -50%);
+    transform: translate(-40%, -40%);
     height:max-content;
+    z-index: 2;
 }
  
 .gift:hover {
-    transform: translate(-50%, -50%) scale(1.2);
+    transform: translate(-40%, -40%) scale(1.2);
+    z-index: 5;
 }
  
 #tree.placing .gift {
